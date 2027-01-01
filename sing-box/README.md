@@ -189,7 +189,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Analytics | 56 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Analytics.json) | 2026/12/31 |
 | Telemetry | 247 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Telemetry.json) | 2026/12/31 |
 | WinSpy | 7 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/WinSpy.json) | 2026/12/13 |
-| HTTPDNS | 47 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.json) | 2026/12/13 |
+| HTTPDNS | 49 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/HTTPDNS.json) | 2027/01/01 |
 | Hijacking | 2 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Hijacking.json) | 2026/12/13 |
 | Privacy | 1,611 | [.srs](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.srs) · [.json](https://raw.githubusercontent.com/elianokk/ruleset/main/sing-box/Privacy.json) | 2026/12/30 |
 

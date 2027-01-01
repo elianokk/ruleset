@@ -164,19 +164,19 @@
     },
     "ASN.mmdb": {
       "source": "DB-IP Lite ASN",
-      "source_url": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.mmdb.gz",
-      "version": "2026-12",
+      "source_url": "https://download.db-ip.com/free/dbip-asn-lite-2027-01.mmdb.gz",
+      "version": "2027-01",
       "license": "CC BY 4.0",
       "release_page": "https://db-ip.com/db/download/ip-to-asn-lite",
       "attribution": "IP Geolocation and ASN data by DB-IP (https://db-ip.com/)",
-      "sha256": "c9d3c3f57a9dc394e754094f5ff8d596857066efd4a5a862afe817bc97b98f66",
-      "compressed_sha256": "40a9148609ed5ac359333ef25ded3c15d96ec81f5a54379e2b656c35f56fb83f",
-      "size": 9732632,
+      "sha256": "b80b12c66f6c9659397961d48bf591a3217d33b22d05cff0ce7638f31f387091",
+      "compressed_sha256": "119c5d28f47492dc2695bbccc739dd4af977b6d2f2e71fe5306a75c83e34f87d",
+      "size": 9751778,
       "validation": {
         "database_type": "DBIP-ASN-Lite (compat=GeoLite2-ASN)",
         "ip_version": 6,
-        "node_count": 1174225,
-        "build_epoch": 1796092981,
+        "node_count": 1179320,
+        "build_epoch": 1798771278,
         "samples": {
           "1.1.1.1": {
             "autonomous_system_number": 13335,
@@ -222,7 +222,7 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "911ae9547b2b3922",
+      "version": "002573c4f6247179",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
         "tag": "202612312203",
@@ -231,12 +231,12 @@
       },
       "v2fly_commit": "0630bc5add4855e5565b08ecc986ff6903164420",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "911ae9547b2b39229db0f37aa08ce57ef2da9662bb193086d204b7f38dee7fa1",
-      "size": 4613762,
+      "sha256": "002573c4f62471797c174c2509488f7aa2c53025f52bfecbf5fead0ff75874c1",
+      "size": 4613807,
       "validation": {
         "service_and_category_groups": 1981,
         "client_groups": 1976,
-        "domain_records": 235876,
+        "domain_records": 235878,
         "native_attributes": {
           "!cn": 200,
           "ads": 3819,
@@ -254,13 +254,13 @@
           "GEOLOCATION-!CN": 27221
         }
       },
-      "github_run_id": "53084979436",
+      "github_run_id": "53118500189",
       "github_run_attempt": "1",
-      "build_inventory_sha256": "c134b683ac12fc51c31ca8f7b1a2c8068f8cbf545bfbfb099e7bc597c56beb52",
-      "client_artifacts_sha256": "32fbbf34177d0a2020a45b2d7044c626f4d69f1dccd69b1b75a512e1331e4a87"
+      "build_inventory_sha256": "5a45325241f7ac8537620170a2fa4308c69c05c532a97fd414e471eade2819cf",
+      "client_artifacts_sha256": "3ba558d302123dd72db78cd74290d2918376707137c24272999999b100626326"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "53084979436",
+  "run_id": "53118500189",
   "run_attempt": "1"
 }

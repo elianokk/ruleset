@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 47
+# Updated: 2027/01/01
+# Rule Count: 49
 
+host,dns.iqiyi.com,reject
+host,dns.weixin.qq.com.cn,reject
 host-suffix,apidns.kwd.inkuai.com,reject
 host-suffix,dns.jd.com,reject
 host-suffix,dns.qiyipic.iqiyi.com,reject

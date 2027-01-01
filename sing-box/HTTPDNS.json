@@ -2,6 +2,10 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "dns.iqiyi.com",
+        "dns.weixin.qq.com.cn"
+      ],
       "domain_suffix": [
         "apidns.kwd.inkuai.com",
         "dns.jd.com",

@@ -1,7 +1,11 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 47
+# Updated: 2027/01/01
+# Rule Count: 49
+
+domain_set:
+  - dns.iqiyi.com
+  - dns.weixin.qq.com.cn
 
 domain_suffix_set:
   - apidns.kwd.inkuai.com

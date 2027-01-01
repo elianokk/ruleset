@@ -189,7 +189,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Analytics | 56 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Analytics.lsr) | 2026/12/31 |
 | Telemetry | 247 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Telemetry.lsr) | 2026/12/31 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/WinSpy.lsr) | 2026/12/13 |
-| HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/HTTPDNS.lsr) | 2026/12/13 |
+| HTTPDNS | 49 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/HTTPDNS.lsr) | 2027/01/01 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Hijacking.lsr) | 2026/12/13 |
 | Privacy | 1,611 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Loon/Privacy.lsr) | 2026/12/30 |
 

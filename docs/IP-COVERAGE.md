@@ -135,7 +135,7 @@ DoH 的 IP 覆盖见[网络服务与 DNS](#network)。
 | [Analytics](../sing-box/Analytics.json) | 56 | 0 | 0 | 0 | 0 |
 | [Telemetry](../sing-box/Telemetry.json) | 247 | 0 | 0 | 0 | 0 |
 | [WinSpy](../sing-box/WinSpy.json) | 7 | 0 | 0 | 0 | 0 |
-| [HTTPDNS](../sing-box/HTTPDNS.json) | 47 | 0 | 0 | 0 | 0 |
+| [HTTPDNS](../sing-box/HTTPDNS.json) | 49 | 0 | 0 | 0 | 0 |
 | [Hijacking](../sing-box/Hijacking.json) | 2 | 0 | 0 | 0 | 0 |
 | [Privacy](../sing-box/Privacy.json) | 1,611 | 0 | 0 | 0 | 0 |
 

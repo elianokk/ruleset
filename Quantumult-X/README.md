@@ -193,7 +193,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | Analytics | 56 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Analytics.list) | 2026/12/31 |
 | Telemetry | 247 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Telemetry.list) | 2026/12/31 |
 | WinSpy | 7 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/WinSpy.list) | 2026/12/13 |
-| HTTPDNS | 47 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/HTTPDNS.list) | 2026/12/13 |
+| HTTPDNS | 49 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/HTTPDNS.list) | 2027/01/01 |
 | Hijacking | 2 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Hijacking.list) | 2026/12/13 |
 | Privacy | 1,611 | [RAW Link](https://raw.githubusercontent.com/elianokk/ruleset/main/Quantumult-X/Privacy.list) | 2026/12/30 |
 

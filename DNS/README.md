@@ -27,6 +27,7 @@ DNS Intl 包含 DoH 和 DoT 的端点，也收录普通解析地址。[Yandex DN
 - TXT 使用 `+.` 域名后缀。MRS 为域名集合，JSON 和 SRS 为 sing-box 规则集。请在解析设置中引用，并选择 DNS 服务器。将整份清单指向 DIRECT 会改变业务线路。
 - `DNS Hijacking.conf` 仅供 dnsmasq 处理已知异常应答。不要把里面的地址当作全局拒绝 IP。`Hijacking` 是另外的域名拦截订阅。
 - `HTTPDNS` 拦截应用内置的解析服务。拦截后，应用未必会改用系统 DNS，也可能无法正常工作。请优先放行业务必需的解析域名。
+- `HTTPDNS` 精确匹配 `dns.iqiyi.com` 和 `dns.weixin.qq.com.cn`，不包含它们的子域。`Business Allow` 也收录了这两个域名。按顺序匹配时，若先命中 `Business Allow`，就会按业务策略放行。要拦截这两个主机，可在放行规则前单独添加两条精确拒绝规则。
 
 ## Mihomo 设置对应关系
 

@@ -130,14 +130,14 @@ Quantumult X 示例默认用 China 直连国内服务，用 AI Intl 代理国际
 | WinSpy | Egern | 7 | 7 | 0 |
 | WinSpy | Shadowrocket | 7 | 7 | 0 |
 | WinSpy | sing-box | 7 | 7 | 0 |
-| HTTPDNS | Mihomo | 47 | 47 | 0 |
-| HTTPDNS | Stash | 47 | 47 | 0 |
-| HTTPDNS | Surge | 47 | 47 | 0 |
-| HTTPDNS | Loon | 47 | 47 | 0 |
-| HTTPDNS | Quantumult X | 47 | 47 | 0 |
-| HTTPDNS | Egern | 47 | 47 | 0 |
-| HTTPDNS | Shadowrocket | 47 | 47 | 0 |
-| HTTPDNS | sing-box | 47 | 47 | 0 |
+| HTTPDNS | Mihomo | 49 | 49 | 0 |
+| HTTPDNS | Stash | 49 | 49 | 0 |
+| HTTPDNS | Surge | 49 | 49 | 0 |
+| HTTPDNS | Loon | 49 | 49 | 0 |
+| HTTPDNS | Quantumult X | 49 | 49 | 0 |
+| HTTPDNS | Egern | 49 | 49 | 0 |
+| HTTPDNS | Shadowrocket | 49 | 49 | 0 |
+| HTTPDNS | sing-box | 49 | 49 | 0 |
 | Hijacking | Mihomo | 2 | 2 | 0 |
 | Hijacking | Stash | 2 | 2 | 0 |
 | Hijacking | Surge | 2 | 2 | 0 |

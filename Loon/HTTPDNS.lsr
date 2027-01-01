@@ -1,8 +1,10 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/13
-# Rule Count: 47
+# Updated: 2027/01/01
+# Rule Count: 49
 
+DOMAIN,dns.iqiyi.com
+DOMAIN,dns.weixin.qq.com.cn
 DOMAIN-SUFFIX,apidns.kwd.inkuai.com
 DOMAIN-SUFFIX,dns.jd.com
 DOMAIN-SUFFIX,dns.qiyipic.iqiyi.com
