@@ -222,17 +222,17 @@
     "GeoSite.dat": {
       "source": "repository rules with native attributes and selected Loyalsoldier groups",
       "source_url": "https://github.com/elianokk/ruleset",
-      "version": "002573c4f6247179",
+      "version": "486b7f7c32bf96cf",
       "supplement": {
         "repository": "Loyalsoldier/v2ray-rules-dat",
-        "tag": "202612312203",
-        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612312203/geosite.dat",
-        "sha256": "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243"
+        "tag": "202701012203",
+        "url": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202701012203/geosite.dat",
+        "sha256": "6f3a7d722ac6f4f4b61acc68184cde8c098566f9c9928f20dfd4e36414f4ab33"
       },
-      "v2fly_commit": "0630bc5add4855e5565b08ecc986ff6903164420",
+      "v2fly_commit": "6b562c47662274fd1c274e0ff6add469d31e3d14",
       "license": "See NOTICE.md for upstream sources, licenses and attribution",
-      "sha256": "002573c4f62471797c174c2509488f7aa2c53025f52bfecbf5fead0ff75874c1",
-      "size": 4613807,
+      "sha256": "486b7f7c32bf96cfca1565da4e12099501cf79956fac871258683055bdafe4d2",
+      "size": 4613811,
       "validation": {
         "service_and_category_groups": 1981,
         "client_groups": 1976,
@@ -254,13 +254,13 @@
           "GEOLOCATION-!CN": 27221
         }
       },
-      "github_run_id": "53118500189",
+      "github_run_id": "53225838376",
       "github_run_attempt": "1",
       "build_inventory_sha256": "5a45325241f7ac8537620170a2fa4308c69c05c532a97fd414e471eade2819cf",
-      "client_artifacts_sha256": "3ba558d302123dd72db78cd74290d2918376707137c24272999999b100626326"
+      "client_artifacts_sha256": "ce95717dda270f6473cbf4c0e1e5f21a6dccfb2ead141983d3c3c7e9add19f22"
     }
   },
   "quality_scope": "Checksums, container parsing, structural schema, sample lookups, size/change gates. No claim of perfect IP-to-country accuracy.",
-  "run_id": "53118500189",
+  "run_id": "53225838376",
   "run_attempt": "1"
 }

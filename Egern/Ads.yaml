@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
+# Updated: 2027/01/02
 # Rule Count: 4493
 
 domain_set:
@@ -1499,6 +1499,7 @@ domain_set:
   - directaclick.com
   - directorym.com
   - discountclick.com
+  - discover-tech.io
   - discreetfield.com
   - disney.my.sentry.io
   - displayvertising.com
@@ -2080,7 +2081,6 @@ domain_set:
   - linksoutside.com
   - linkstable.com
   - linkstorms.com
-  - linkswaper.com
   - linksynergy.com
   - linktarget.com
   - linkvertise.com

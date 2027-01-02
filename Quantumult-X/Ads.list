@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
+# Updated: 2027/01/02
 # Rule Count: 4492
 
 host,1-1ads.com,reject
@@ -1498,6 +1498,7 @@ host,direct-promo.pro,reject
 host,directaclick.com,reject
 host,directorym.com,reject
 host,discountclick.com,reject
+host,discover-tech.io,reject
 host,discreetfield.com,reject
 host,disney.my.sentry.io,reject
 host,displayvertising.com,reject
@@ -2079,7 +2080,6 @@ host,links.zoopla.co.uk,reject
 host,linksoutside.com,reject
 host,linkstable.com,reject
 host,linkstorms.com,reject
-host,linkswaper.com,reject
 host,linksynergy.com,reject
 host,linktarget.com,reject
 host,linkvertise.com,reject

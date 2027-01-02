@@ -1,6 +1,6 @@
 # Author: elianokk
 # Repository: https://github.com/elianokk/ruleset
-# Updated: 2026/12/30
+# Updated: 2027/01/02
 # Rule Count: 4493
 
 payload:
@@ -1499,6 +1499,7 @@ payload:
   - "DOMAIN,directaclick.com"
   - "DOMAIN,directorym.com"
   - "DOMAIN,discountclick.com"
+  - "DOMAIN,discover-tech.io"
   - "DOMAIN,discreetfield.com"
   - "DOMAIN,disney.my.sentry.io"
   - "DOMAIN,displayvertising.com"
@@ -2080,7 +2081,6 @@ payload:
   - "DOMAIN,linksoutside.com"
   - "DOMAIN,linkstable.com"
   - "DOMAIN,linkstorms.com"
-  - "DOMAIN,linkswaper.com"
   - "DOMAIN,linksynergy.com"
   - "DOMAIN,linktarget.com"
   - "DOMAIN,linkvertise.com"

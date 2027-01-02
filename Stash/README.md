@@ -184,7 +184,7 @@ B 站的普通视频节点（如 `cn-gddg-cm-01-02.bilivideo.com`）已移出 **
 | :---: | :---: | :---: | :---: |
 | Business Allow | 28 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Business%20Allow.mrs) | 2026/12/12 |
 | pcdn | 272 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/pcdn.mrs) | 2026/12/25 |
-| Ads | 4,493 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2026/12/30 |
+| Ads | 4,493 | [YAML](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.yaml) · [MRS 域名](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Ads.mrs) | 2027/01/02 |
 | Trackers | 1,360 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Trackers.mrs) | 2026/12/30 |
 | Analytics | 56 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Analytics.mrs) | 2026/12/31 |
 | Telemetry | 247 | [DOMAIN](https://raw.githubusercontent.com/elianokk/ruleset/main/Stash/Telemetry.mrs) | 2026/12/31 |
